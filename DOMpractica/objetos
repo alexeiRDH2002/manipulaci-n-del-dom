@@ -1,0 +1,20 @@
+[
+{
+    "nombre": "mesi",
+    "apellido": "perez",
+    "edad": 30,
+    "equipos": [
+        "equipo1",
+        "equipo2",
+        "muercielagos de haumuchil"]
+},
+{
+    "nombre": "alexei",
+    "apellido": "tilin",
+    "edad": 30,
+    "equipos": [
+        "equipo1",
+        "equipo2",
+        "muercielagos de haumuchil"]
+}
+]
